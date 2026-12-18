@@ -64,6 +64,11 @@ void estrai(){
 	delete daTogliere;
 }
 
+void prepareLevel(){
+	for(int i=0; i<20+1; i++){ //+1 bc genOstacoli chiama estrai all inizio;	
+		accoda(false);
+	}
+}
 void genOstacoli(){
 	estrai();
 	if(rand()%(40-distanceFromLastObs)==0){
